@@ -1,0 +1,29 @@
+# Eye and Smile Detection using OpenCV
+
+This project detects eyes and smiles in real time using Python and OpenCV Haar Cascade classifiers.
+
+## Features
+- Face Detection
+- Eye Detection
+- Smile Detection
+
+## Technologies Used
+- Python
+- OpenCV
+
+## Run
+
+```bash
+python main.py
+
+
+Save karo.
+
+---
+
+# STEP 6 — Ab Upload Start Karna
+
+Terminal open karo:
+
+```text id="jl0q7g"
+Ctrl + `
